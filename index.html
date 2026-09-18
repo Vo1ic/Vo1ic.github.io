@@ -1,486 +1,102 @@
 <!DOCTYPE html>
-<html lang="uk">
 
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Vo1ic — Full-Stack Developer, AI Automation Specialist & CyberSec Enthusiast. Portfolio website showcasing skills in web development, AI integration, and cybersecurity." />
-  <title>Vo1ic — Dev Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#171a1c" name="theme-color"/>
+<meta content="Vo1ic — full-stack developer. Web development, backend systems, automation and cybersecurity." name="description"/>
+<meta content="Vo1ic — Full-stack developer" property="og:title"/>
+<meta content="Web development, backend systems and automation. Cybersecurity student." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://vo1ic.github.io/" property="og:url"/>
+<meta content="https://vo1ic.github.io/assets/avatar-study.webp" property="og:image"/>
+<title>Vo1ic — Full-stack developer</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="style.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
 </head>
-
 <body>
-
-  <!-- Custom Cursor -->
-  <div id="cursor" class="cursor"></div>
-  <div id="cursor-trail" class="cursor-trail"></div>
-
-  <!-- Scanline Overlay -->
-  <div class="scanlines"></div>
-
-  <!-- Noise Overlay -->
-  <div class="noise"></div>
-
-  <!-- Navigation -->
-  <nav id="navbar">
-    <div class="nav-logo">
-      <span class="glitch-sm" data-text="Vo1ic">Vo1ic</span>
-      <span class="nav-logo-sub">// system online</span>
-    </div>
-    <ul class="nav-links">
-      <li><a href="#hero" class="nav-link" data-section="00">HOME</a></li>
-      <li><a href="#skills" class="nav-link" data-section="01">SKILLS</a></li>
-      <li><a href="#services" class="nav-link" data-section="02">SERVICES</a></li>
-      <li><a href="#contact" class="nav-link" data-section="03">CONTACT</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="status-dot"></span>
-      <span class="status-text">AVAILABLE FOR HIRE</span>
-    </div>
-  </nav>
-
-  <!-- ============ HERO SECTION ============ -->
-  <section id="hero" class="hero-section">
-    <div class="hero-grid-bg"></div>
-    <div class="particles-container" id="particles"></div>
-
-    <div class="hero-content">
-      <div class="hero-pre-title">
-        <span class="terminal-prefix">&gt; </span>
-        <span class="pre-text" id="pre-text">INITIALIZING PROFILE...</span>
-      </div>
-
-      <h1 class="hero-title glitch" data-text="Vo1ic">Vo1ic</h1>
-
-      <div class="hero-role-line">
-        <span class="role-prefix">// </span>
-        <span id="typewriter" class="typewriter-text"></span>
-        <span class="cursor-blink">_</span>
-      </div>
-
-      <p class="hero-description">
-        Building systems that <span class="neon-green">think</span>,
-        securing what others leave <span class="neon-purple">vulnerable</span>,
-        shipping code that <span class="neon-blue">matters</span>.
-      </p>
-
-      <div class="hero-cta-row">
-        <a href="#skills" class="btn-primary" id="btn-explore">
-          <span class="btn-text">EXPLORE SYSTEMS</span>
-          <span class="btn-glitch"></span>
-        </a>
-        <a href="#contact" class="btn-secondary" id="btn-hire">
-          <span>HIRE ME</span>
-        </a>
-      </div>
-
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-num" data-target="50">0</span><span class="stat-unit">+</span>
-          <span class="stat-label">Projects</span>
-        </div>
-        <div class="stat-divider">//</div>
-        <div class="stat-item">
-          <span class="stat-num" data-target="3">0</span><span class="stat-unit">+</span>
-          <span class="stat-label">Years Exp</span>
-        </div>
-        <div class="stat-divider">//</div>
-        <div class="stat-item">
-          <span class="stat-num" data-target="15">0</span><span class="stat-unit">+</span>
-          <span class="stat-label">CTF Solved</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="hero-scroll-hint">
-      <span>SCROLL DOWN</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- ============ SKILLS SECTION ============ -->
-  <section id="skills" class="skills-section">
-    <div class="section-header">
-      <span class="section-index">01</span>
-      <h2 class="section-title">./skills <span class="blink-cursor">|</span></h2>
-      <p class="section-sub">cat /etc/vo1ic/tech-stack.json</p>
-    </div>
-
-    <div class="skills-grid">
-
-      <!-- Frontend Card -->
-      <div class="skill-card card-frontend" id="card-frontend">
-        <div class="card-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span class="card-title-bar">frontend.exe</span>
-          <span class="card-status">● RUNNING</span>
-        </div>
-        <div class="card-body">
-          <div class="terminal-line">
-            <span class="t-prompt">$</span>
-            <span class="t-cmd">ls ./frontend --icons</span>
-          </div>
-          <div class="skill-tags">
-            <span class="tag tag-yellow">JS ES2024</span>
-            <span class="tag tag-orange">HTML5</span>
-            <span class="tag tag-blue">CSS3</span>
-            <span class="tag tag-pink">UI/UX</span>
-            <span class="tag tag-green">Animations</span>
-            <span class="tag tag-cyan">DOM Mastery</span>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <span class="bar-label">JavaScript</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="92" style="--color: #f7df1e"></div>
-              </div>
-              <span class="bar-pct">92%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">CSS3 / Animations</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="95" style="--color: #1572b6"></div>
-              </div>
-              <span class="bar-pct">95%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">HTML5</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="98" style="--color: #e34f26"></div>
-              </div>
-              <span class="bar-pct">98%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">UI/UX Design</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="85" style="--color: #ff6bff"></div>
-              </div>
-              <span class="bar-pct">85%</span>
-            </div>
-          </div>
-          <div class="card-accent-label">⚡ MAIN SPECIALIZATION</div>
-        </div>
-      </div>
-
-      <!-- Backend Card -->
-      <div class="skill-card card-backend" id="card-backend">
-        <div class="card-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span class="card-title-bar">backend_core.py</span>
-          <span class="card-status">● RUNNING</span>
-        </div>
-        <div class="card-body">
-          <div class="terminal-line">
-            <span class="t-prompt">$</span>
-            <span class="t-cmd">cat requirements.txt</span>
-          </div>
-          <div class="skill-tags">
-            <span class="tag tag-blue-dark">Python</span>
-            <span class="tag tag-teal">FastAPI</span>
-            <span class="tag tag-gray">C / C++</span>
-            <span class="tag tag-green-dark">C#</span>
-            <span class="tag tag-blue">SQL</span>
-            <span class="tag tag-cyan">REST API</span>
-            <span class="tag tag-orange">Async/Await</span>
-            <span class="tag tag-pink">OOP</span>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <span class="bar-label">Python (OOP, async, decorators)</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="90" style="--color: #3776ab"></div>
-              </div>
-              <span class="bar-pct">90%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">REST API / FastAPI</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="87" style="--color: #009688"></div>
-              </div>
-              <span class="bar-pct">87%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">C / C++ / C#</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="75" style="--color: #00599c"></div>
-              </div>
-              <span class="bar-pct">75%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">SQL & Databases</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="80" style="--color: #4479a1"></div>
-              </div>
-              <span class="bar-pct">80%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">Async / Concurrency</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="83" style="--color: #ff6600"></div>
-              </div>
-              <span class="bar-pct">83%</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- CyberSec / AI Card -->
-      <div class="skill-card card-cybersec" id="card-cybersec">
-        <div class="card-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span class="card-title-bar">cybersec_ai.sh</span>
-          <span class="card-status card-status-red">● ACTIVE</span>
-        </div>
-        <div class="card-body">
-          <div class="terminal-line">
-            <span class="t-prompt">$</span>
-            <span class="t-cmd">sudo ./run_recon.sh --verbose</span>
-          </div>
-          <div class="skill-tags">
-            <span class="tag tag-red">CTF</span>
-            <span class="tag tag-orange">OSINT</span>
-            <span class="tag tag-purple">LLM APIs</span>
-            <span class="tag tag-green">TG Bots</span>
-            <span class="tag tag-pink">Web Exploit</span>
-            <span class="tag tag-cyan">OpSec</span>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <span class="bar-label">CTF</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="82" style="--color: #ff0040"></div>
-              </div>
-              <span class="bar-pct">82%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">OSINT</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="88" style="--color: #ff6600"></div>
-              </div>
-              <span class="bar-pct">88%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">LLM Integration</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="90" style="--color: #7b00ff"></div>
-              </div>
-              <span class="bar-pct">90%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">Telegram Bots</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="93" style="--color: #00ff41"></div>
-              </div>
-              <span class="bar-pct">93%</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tools & Optimization Card -->
-      <div class="skill-card card-tools" id="card-tools">
-        <div class="card-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span class="card-title-bar">tools_optim.cfg</span>
-          <span class="card-status">● RUNNING</span>
-        </div>
-        <div class="card-body">
-          <div class="terminal-line">
-            <span class="t-prompt">$</span>
-            <span class="t-cmd">pip show tools && perf stat</span>
-          </div>
-          <div class="skill-tags">
-            <span class="tag tag-green">Git</span>
-            <span class="tag tag-orange">Docker</span>
-            <span class="tag tag-blue">Linux</span>
-            <span class="tag tag-purple">Optimization</span>
-            <span class="tag tag-cyan">requests</span>
-            <span class="tag tag-yellow">aiohttp</span>
-            <span class="tag tag-pink">Regex</span>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <span class="bar-label">Code Optimization</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="88" style="--color: #7b00ff"></div>
-              </div>
-              <span class="bar-pct">88%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">Git / Version Control</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="92" style="--color: #f05032"></div>
-              </div>
-              <span class="bar-pct">92%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">Linux / Shell</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="80" style="--color: #00bfff"></div>
-              </div>
-              <span class="bar-pct">80%</span>
-            </div>
-            <div class="skill-bar-item">
-              <span class="bar-label">HTTP libs (requests, aiohttp)</span>
-              <div class="bar-track">
-                <div class="bar-fill" data-width="91" style="--color: #00ff41"></div>
-              </div>
-              <span class="bar-pct">91%</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============ SERVICES SECTION ============ -->
-  <section id="services" class="services-section">
-    <div class="section-header">
-      <span class="section-index">02</span>
-      <h2 class="section-title">./services <span class="blink-cursor">|</span></h2>
-      <p class="section-sub">ls /available-orders/ --all</p>
-    </div>
-
-    <div class="services-cards-row">
-      <div class="service-item">
-        <div class="service-icon">🌐</div>
-        <h3 class="service-name">Web Development</h3>
-        <p class="service-desc">Custom sites with advanced animations, unique UX, and optimized performance. From
-          landing pages to complex SPAs.</p>
-      </div>
-      <div class="service-item">
-        <div class="service-icon">🤖</div>
-        <h3 class="service-name">Telegram Bots</h3>
-        <p class="service-desc">Fully automated bots with FSM logic, payment integration, admin panels, and AI-powered
-          responses.</p>
-      </div>
-      <div class="service-item">
-        <div class="service-icon">🕷️</div>
-        <h3 class="service-name">Parsers & Scrapers</h3>
-        <p class="service-desc">Reliable data extraction systems with anti-detection, proxy rotation, and structured
-          output.</p>
-      </div>
-      <div class="service-item">
-        <div class="service-icon">🧠</div>
-        <h3 class="service-name">AI Integration</h3>
-        <p class="service-desc">LLM-powered pipelines, chatbots, and automation agents using Claude, Qwen, and custom
-          models.</p>
-      </div>
-    </div>
-
-    <!-- Order Form -->
-    <div class="order-form-wrapper">
-      <div class="form-terminal">
-        <div class="form-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span class="form-header-title">// new_order.exe — SECURE CHANNEL ESTABLISHED</span>
-        </div>
-        <form id="order-form" class="order-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="client-name">&gt; CLIENT NAME</label>
-              <input type="text" id="client-name" name="name" class="form-input" placeholder="John Doe"
-                autocomplete="off" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="client-contact">&gt; TELEGRAM / EMAIL</label>
-              <input type="text" id="client-contact" name="contact" class="form-input"
-                placeholder="@username or email@example.com" autocomplete="off" required />
-            </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="task-desc">&gt; TASK DESCRIPTION</label>
-            <textarea id="task-desc" name="task" class="form-textarea"
-              placeholder="Describe your project requirements..." rows="5" required></textarea>
-          </div>
-          <div class="form-bottom">
-            <div class="form-note">
-              <span class="form-note-icon">⚠️</span>
-              <span class="form-disclaimer">
-                Demo form - no data is sent. Contact directly:
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vo1ic1337@gmail.com" target="_blank"
-                  class="disclaimer-link">
-                  vo1ic1337@gmail.com
-                </a>
-              </span>
-            </div>
-            <button type="submit" class="btn-submit" id="btn-submit">
-              <span class="submit-icon">⚡</span>
-              <span class="submit-text">SEND ENCRYPTED DATA</span>
-              <div class="submit-glow"></div>
-            </button>
-          </div>
-        </form>
-
-        <!-- Success Overlay -->
-        <div class="form-success" id="form-success">
-          <div class="success-icon">✓</div>
-          <div class="success-title">DATA ENCRYPTED &amp; SENT</div>
-          <div class="success-sub">// Packet delivered. Awaiting response...</div>
-          <div class="success-progress">
-            <div class="success-bar"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOOTER / CONTACT SECTION ============ -->
-  <footer id="contact" class="footer-section">
-    <div class="footer-grid"></div>
-    <div class="footer-content">
-      <div class="footer-terminal">
-        <div class="footer-terminal-header">
-          <div class="card-dots"><span></span><span></span><span></span></div>
-          <span>contact.sh</span>
-        </div>
-        <div class="footer-terminal-body">
-          <div class="ft-line">
-            <span class="ft-prompt">root@vo1ic:~$</span>
-            <span class="ft-cmd"> cat ./contact-info.txt</span>
-          </div>
-          <div class="ft-output">
-            <span class="ft-key">EMAIL </span><span class="ft-sep">::</span>
-            <a href="mailto:vo1ic1337@gmail.com" class="ft-email neon-link">vo1ic1337@gmail.com</a>
-          </div>
-          <div class="ft-output">
-            <span class="ft-key">STATUS </span><span class="ft-sep">::</span>
-            <span class="ft-val neon-green">● OPEN FOR PROJECTS</span>
-          </div>
-          <div class="ft-output">
-            <span class="ft-key">RESPONSE </span><span class="ft-sep">::</span>
-            <span class="ft-val">Within 24 hours</span>
-          </div>
-          <div class="ft-line mt-16">
-            <span class="ft-prompt">root@vo1ic:~$</span>
-            <span class="ft-cursor">_</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-brand">
-        <div class="footer-logo glitch-sm" data-text="Vo1ic">Vo1ic</div>
-        <p class="footer-tagline">// Building systems that matter.</p>
-        <div class="footer-links">
-          <a href="https://github.com/Vo1ic" target="_blank" class="footer-social-btn">GitHub</a>
-          <a href="mailto:vo1ic1337@gmail.com" class="footer-social-btn footer-email-btn">Email</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>⚡ Vo1ic © 2026 — Crafted with caffeine &amp; clean code</span>
-      <span class="footer-hash"># v1.0.0-stable</span>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+<div aria-hidden="true" class="reading-progress"></div>
+<div class="container nav-shell">
+<a aria-label="Vo1ic — back to top" class="wordmark" href="#home">vo1ic<span>.</span></a>
+<button aria-controls="navigation" aria-expanded="false" class="menu-toggle" type="button"><span>Menu</span><span aria-hidden="true" class="menu-icon"></span></button>
+<nav aria-label="Main navigation" id="navigation">
+<a href="#skills">Stack</a><a href="#security">Security</a><a href="#identity">Profile design</a><a href="#work">Services</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="hero-stage">
+<div aria-hidden="true" class="hero-backdrop"></div>
+<section aria-labelledby="hero-title" class="hero container" id="home">
+<div class="hero-copy">
+<p class="eyebrow"><span aria-hidden="true" class="small-line"></span> FULL-STACK DEVELOPER</p>
+<h1 id="hero-title">vo1ic<span>.</span></h1>
+<p class="hero-intro">Web development.<br/><span>With a distinct identity.</span></p>
+<p class="hero-description">Full-stack applications, integrations and automation.<br/>Cybersecurity student. Avatar-led profile design.</p>
+<div class="hero-actions"><a class="button button-primary" href="mailto:vo1ic1337@gmail.com">Discuss a project <span aria-hidden="true">↗</span></a><a class="text-link" href="#skills">Explore the stack <span aria-hidden="true">↓</span></a></div>
+<p class="hero-footnote mono">DEVELOPMENT / SECURITY / VISUAL IDENTITY</p>
+</div>
+<div aria-hidden="true" class="hero-art">
+<div class="portrait-orbit"></div>
+<div class="portrait"><img alt="" fetchpriority="high" height="724" src="assets/avatar-study.webp" width="2172"/></div>
+<span class="art-index mono">FIG. 01 / Vo1ic</span><span class="art-cross">+</span>
+<div class="art-note mono">PROFILE<br/>DEVELOPMENT &amp; SECURITY</div>
+</div>
+<div class="hero-bottom mono"><span><i aria-hidden="true"></i> DEVELOPMENT / PERSONAL PROFILE</span><a href="#skills">01 — SCROLL <span aria-hidden="true">↓</span></a></div>
+</section>
+</div>
+<section aria-labelledby="skills-title" class="section container" id="skills">
+<div class="section-heading"><div><p class="eyebrow">01 / STACK</p><h2 id="skills-title">Development stack<span>.</span></h2></div><p class="section-aside">From the interface<br/>to the backend.</p></div>
+<div class="stack-grid">
+<article class="stack-card"><div class="card-label mono"><span>01</span> BACKEND <span aria-hidden="true">↗</span></div><h3>Backend development</h3><ul class="technology-list"><li>PHP <span>Laravel</span></li><li>Python <span>FastAPI</span></li></ul><p class="card-foot mono">APPLICATIONS / API / INTEGRATIONS</p></article>
+<article class="stack-card"><div class="card-label mono"><span>02</span> FRONTEND <span aria-hidden="true">↗</span></div><h3>Web interfaces</h3><ul class="technology-list"><li>JavaScript <span>React</span></li><li>HTML <span>CSS</span></li></ul><p class="card-foot mono">INTERFACES / COMPONENTS / LAYOUTS</p></article>
+<article class="stack-card"><div class="card-label mono"><span>03</span> LANGUAGES <span aria-hidden="true">↗</span></div><h3>Programming languages</h3><ul class="technology-list"><li>C <span>C++</span></li><li>C# <span aria-hidden="true" class="empty-mark">—</span></li></ul><p class="card-foot mono">CODE / STRUCTURE / LOGIC</p></article>
+</div>
+</section>
+<section aria-labelledby="security-title" class="section container" id="security">
+<div class="security-panel">
+<div aria-hidden="true" class="security-orbits"></div>
+<div class="section-heading"><div><p class="eyebrow">02 / SECURITY</p><h2 id="security-title">Security<span>.</span></h2></div><p class="section-aside">Learning &amp; researching.</p></div>
+<div class="security-grid"><article><span class="mono">01 /</span><h3>OSINT</h3><p>Open-source intelligence.</p></article><article><span class="mono">02 /</span><h3>Reverse engineering</h3><p>Understanding software.</p></article><article><span class="mono">03 /</span><h3>Forensics</h3><p>Investigating digital traces.</p></article><article><span class="mono">04 /</span><h3>Web security</h3><p>Web application security.</p></article></div>
+</div>
+</section>
+<section aria-labelledby="identity-title" class="section container identity-section" id="identity">
+<div class="identity-layout">
+<div class="identity-copy">
+<p class="eyebrow">03 / VISUAL IDENTITY</p>
+<h2 id="identity-title">Your avatar.<br/>Your atmosphere<span>.</span></h2>
+<p>A profile that feels like one visual set. I use your avatar as the starting point for the palette, imagery, typography and layout.</p>
+<ul class="identity-deliverables"><li>GitHub profile READMEs</li><li>Banners &amp; profile graphics</li><li>Personal websites</li></ul>
+<a class="text-link" href="mailto:vo1ic1337@gmail.com?subject=Avatar-led%20profile%20design">Discuss your profile <span aria-hidden="true">↗</span></a>
+<p class="identity-note mono">FEATURED / MY OWN VISUAL IDENTITY</p>
+</div>
+<div class="identity-showcase" style="--preview-accent:#79a589">
+<div class="showcase-toolbar"><span class="mono">PROFILE / DESIGN STUDY</span><div aria-label="Preview accent color" class="palette-switcher" role="group"><button aria-label="Sage green accent" aria-pressed="true" class="palette-dot" data-accent="#79a589" style="--swatch:#79a589" type="button"></button><button aria-label="Forest green accent" aria-pressed="false" class="palette-dot" data-accent="#568568" style="--swatch:#568568" type="button"></button><button aria-label="Muted mint accent" aria-pressed="false" class="palette-dot" data-accent="#8fb6ad" style="--swatch:#8fb6ad" type="button"></button></div></div>
+<div class="showcase-cover"><img alt="Monochrome anime portrait with a charcoal jacket and a fine muted green oval frame." height="1024" loading="lazy" src="assets/identity-art.webp" width="1536"/><button aria-label="Expand profile artwork" class="expand-art" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M8 3H3V8M16 3H21V8M3 16V21H8M16 21H21V16"></path></svg></button></div>
+<div class="showcase-profile"><div class="showcase-avatar"><img alt="Vo1ic anime avatar" height="80" loading="lazy" src="assets/avatar-study.webp" width="80"/></div><div><span class="showcase-name">vo1ic<span>.</span></span><p class="mono">DEVELOPMENT &amp; SECURITY</p></div><span class="showcase-index mono">01 / IDENTITY</span></div>
+<div class="showcase-details"><div><span class="mono">PALETTE</span><div aria-hidden="true" class="palette-strips"><i></i><i></i><i></i><i></i></div></div><div><span class="mono">TYPE / DETAIL</span><p>vo1ic / <span class="mono">Aa 01</span></p></div></div>
+<p class="showcase-caption mono">AVATAR → PALETTE → PROFILE</p>
+</div>
+</div>
+<div class="atmosphere-strip"><img alt="Quiet graphite anime rooftops, rain haze and muted green windows." height="724" loading="lazy" src="assets/city-atmosphere.webp" width="2172"/><div><span class="mono">ATMOSPHERE / 02</span><span class="mono">CHARCOAL · GRAIN · MUTED GREEN</span></div></div>
+</section>
+<section aria-labelledby="work-title" class="section container" id="work">
+<div class="work-layout"><div class="work-intro"><p class="eyebrow">04 / DEVELOPMENT</p><h2 id="work-title">What I<br/>work on<span>.</span></h2><p>Individual components.<br/>Complete applications.</p><a class="text-link" href="mailto:vo1ic1337@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+<div class="work-list"><details class="service-detail" open=""><summary><span class="mono work-number">01</span><h3>Web development</h3><span aria-hidden="true" class="service-toggle">+</span></summary><p>Websites and React interfaces, with backend systems built on Laravel and FastAPI.</p></details><details class="service-detail"><summary><span class="mono work-number">02</span><h3>APIs &amp; integrations</h3><span aria-hidden="true" class="service-toggle">+</span></summary><p>Connecting services, integrating external APIs and processing data.</p></details><details class="service-detail"><summary><span class="mono work-number">03</span><h3>Automation</h3><span aria-hidden="true" class="service-toggle">+</span></summary><p>Bots, data collection and scripts for repetitive workflows.</p></details><details class="service-detail"><summary><span class="mono work-number">04</span><h3>Avatar-led profile design</h3><span aria-hidden="true" class="service-toggle">+</span></summary><p>GitHub READMEs, banners and personal websites with a visual identity based on your avatar.</p></details></div></div>
+</section>
+<section aria-labelledby="contact-title" class="section container contact-section" id="contact">
+<div class="contact-panel"><p class="eyebrow">05 / CONTACT</p><h2 id="contact-title">Have something<br/><span>in mind?</span></h2><div class="email-row"><a class="email-link" href="mailto:vo1ic1337@gmail.com">vo1ic1337@gmail.com <span aria-hidden="true">↗</span></a><button aria-label="Copy email" class="copy-email" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V4H4V16H8"></path></svg></button></div><p aria-live="polite" class="copy-status mono" id="copy-status" role="status"></p><div class="contact-detail mono">EMAIL / DIRECT CONTACT</div><div aria-hidden="true" class="contact-orbit"></div></div>
+</section>
+</main>
+<footer class="container footer"><a class="wordmark" href="#home">vo1ic<span>.</span></a><span class="mono">© <span id="year">2026</span> Vo1ic</span><a class="mono back-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a></footer>
+  <dialog id="art-dialog" class="art-dialog" aria-labelledby="art-dialog-title">
+    <div class="dialog-bar"><h2 id="art-dialog-title" class="mono">PROFILE / ARTWORK</h2><button class="close-dialog" type="button" aria-label="Close artwork">×</button></div>
+    <img src="assets/identity-art.webp" alt="Full avatar-led anime artwork in graphite gray and muted green." width="1536" height="1024" loading="lazy">
+    <p class="mono">PERSONAL VISUAL IDENTITY / Vo1ic</p>
+  </dialog>
 </body>
-
 </html>
